@@ -10,14 +10,38 @@ The model itself is merged into [ARCADE](https://github.com/bagherilab/ARCADE), 
 
 ## Installation
 
-Requires Python 3.11 or newer. With [uv](https://docs.astral.sh/uv/), which installs the exact package versions used for the paper:
+First get the code:
+
+```bash
+git clone https://github.com/bagherilab/neuroblast-lineage-cpm-analysis.git
+cd neuroblast-lineage-cpm-analysis
+```
+
+Then choose one of these.
+
+### Option 1: uv
+
+Enough to make the figures. Requires Python 3.11 or newer. [uv](https://docs.astral.sh/uv/) installs the exact package versions used for the paper:
 
 ```bash
 uv sync
 source .venv/bin/activate
 ```
 
-Or use [Docker](#docker), which also includes Java and ARCADE.
+Running the simulations also needs Java 21 and an ARCADE jar (see [Run the simulations](#run-the-simulations)).
+
+### Option 2: Docker
+
+Includes Python, Java and ARCADE, so nothing else needs installing:
+
+```bash
+docker build -t neuroblast-cpm .
+docker run --rm -it -v "$PWD/data:/work/data" -v "$PWD/figures:/work/figures" neuroblast-cpm
+```
+
+This opens a terminal where you can run the commands below. Skip the steps for building ARCADE, because `ARCADE_JAR` is already set. Data and figures are saved in `data/` and `figures/` on your computer.
+
+Text in the figures looks slightly different, because Docker uses Liberation Sans in place of Arial.
 
 ## Make the figures
 
@@ -88,17 +112,6 @@ python process_data.py experimental
 ```
 
 This matches neuroblasts and progeny to lineages, projects each lineage onto the plane that shows it most widely (the first two principal components of its surface), and measures it. The outline follows the lineage's real, non-convex shape. `analysis/experimental/projection_sides.csv` records which side of the plane each lineage was viewed from in the paper, because that depends on the math library.
-
-## Docker
-
-The image contains ARCADE, Java, Python and this code. Data and panels stay in folders on your computer.
-
-```bash
-docker build -t neuroblast-cpm .
-docker run --rm -it -v "$PWD/data:/work/data" -v "$PWD/figures:/work/figures" neuroblast-cpm
-```
-
-This opens a terminal where all the commands above work, with `ARCADE_JAR` already set. On Linux, add `--user "$(id -u):$(id -g)"` so that you own the files it makes. Text looks slightly different in Docker, which uses Liberation Sans in place of Arial.
 
 ## Layout
 
