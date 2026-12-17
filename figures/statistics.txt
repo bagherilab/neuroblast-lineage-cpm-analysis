@@ -1,0 +1,185 @@
+## fig1
+
+WT experiment, Lineage area (µm²): median 428.00, IQR 381.04-509.83, mean 452.41, SD 105.90, n = 60
+WT experiment, Total NB area (µm²): median 102.33, IQR 88.13-116.98, mean 104.29, SD 38.04, n = 60
+WT experiment, Mean NB area (µm²/cell): median 102.33, IQR 88.13-116.98, mean 104.29, SD 38.04, n = 60
+WT experiment, Pros count (cells): median 43.00, IQR 27.00-56.50, mean 44.93, SD 21.86, n = 60
+WT experiment, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 60
+WT simulation, Lineage area (µm²): median 476.28, IQR 474.16-478.21, mean 476.15, SD 3.43, n = 50
+WT simulation, Total NB area (µm²): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+WT simulation, Mean NB area (µm²/cell): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+WT simulation, Pros count (cells): median 48.00, IQR 47.00-48.00, mean 47.44, SD 0.67, n = 50
+WT simulation, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+
+## fig4
+
+Experimental WT, exposed fraction of the NB perimeter: median 0.403, IQR 0.236-0.536, n = 60
+Apical axis reorientation, Base: median 0.663, IQR 0.642-0.676, n = 50
+Apical axis reorientation, 15: median 0.566, IQR 0.548-0.608, n = 50
+Apical axis reorientation, 30: median 0.407, IQR 0.234-0.507, n = 50
+Apical axis reorientation, 45: median 0.178, IQR 0.000-0.333, n = 50
+Persistent apical axis rotation, Base: median 0.663, IQR 0.642-0.676, n = 50
+Persistent apical axis rotation, 5: median 0.540, IQR 0.513-0.563, n = 50
+Persistent apical axis rotation, 10: median 0.188, IQR 0.092-0.254, n = 50
+Persistent apical axis rotation, 15: median 0.000, IQR 0.000-0.000, n = 50
+Division orientation range, Base: median 0.663, IQR 0.642-0.676, n = 50
+Division orientation range, 24: median 0.602, IQR 0.567-0.625, n = 50
+Division orientation range, 41: median 0.556, IQR 0.517-0.586, n = 50
+Division orientation range, 57: median 0.433, IQR 0.341-0.494, n = 50
+Division orientation range, 74: median 0.220, IQR 0.150-0.385, n = 50
+Division orientation range, 90: median 0.085, IQR 0.000-0.205, n = 50
+Differentiation rule (50% offset), apical: median 0.563, IQR 0.535-0.581, n = 50
+Differentiation rule (50% offset), basal: median 0.557, IQR 0.531-0.572, n = 50
+Differentiation rule (50% offset), random: median 0.138, IQR 0.000-0.200, n = 50
+Offset shift, Base: median 0.663, IQR 0.642-0.676, n = 50
+Offset shift, 50%: median 0.563, IQR 0.535-0.581, n = 50
+Offset shift, 22%: median 0.604, IQR 0.593-0.621, n = 50
+Offset shift, 7%: median 0.644, IQR 0.631-0.662, n = 50
+NB identity, apical vs basal: Mann-Whitney p = 0.292
+Offset shift, Base: median 48 progeny
+Offset shift, 50%: median 29 progeny
+Offset shift, 22%: median 40 progeny
+Offset shift, 7%: median 75 progeny
+
+## fig5
+
+wt exp, Lineage area (µm²): median 428.00, IQR 381.04-509.83, mean 452.41, SD 105.90, n = 60
+wt exp, Total NB area (µm²): median 102.33, IQR 88.13-116.98, mean 104.29, SD 38.04, n = 60
+wt exp, Mean NB area (µm²/cell): median 102.33, IQR 88.13-116.98, mean 104.29, SD 38.04, n = 60
+wt exp, Pros count (cells): median 43.00, IQR 27.00-56.50, mean 44.93, SD 21.86, n = 60
+wt exp, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 60
+wt sim, Lineage area (µm²): median 476.28, IQR 474.16-478.21, mean 476.15, SD 3.43, n = 50
+wt sim, Total NB area (µm²): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+wt sim, Mean NB area (µm²/cell): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+wt sim, Pros count (cells): median 48.00, IQR 47.00-48.00, mean 47.44, SD 0.67, n = 50
+wt sim, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+mud exp, Lineage area (µm²): median 321.30, IQR 264.69-372.69, mean 327.70, SD 84.70, n = 59
+mud exp, Total NB area (µm²): median 69.93, IQR 53.86-87.70, mean 72.14, SD 22.83, n = 59
+mud exp, Mean NB area (µm²/cell): median 42.07, IQR 28.87-55.75, mean 46.48, SD 21.48, n = 59
+mud exp, Pros count (cells): median 33.00, IQR 22.00-47.50, mean 36.93, SD 20.64, n = 59
+mud exp, NB count (cells): median 2.00, IQR 1.00-2.00, mean 1.80, SD 0.87, n = 59
+mud sim, Lineage area (µm²): median 4114.53, IQR 2533.77-5087.25, mean 4086.54, SD 2104.61, n = 50
+mud sim, Total NB area (µm²): median 2414.02, IQR 1351.87-2967.16, mean 2332.37, SD 1367.15, n = 50
+mud sim, Mean NB area (µm²/cell): median 108.12, IQR 107.50-108.60, mean 107.82, SD 1.40, n = 50
+mud sim, Pros count (cells): median 211.00, IQR 140.50-249.75, mean 199.72, SD 84.75, n = 50
+mud sim, NB count (cells): median 23.00, IQR 12.50-27.75, mean 21.62, SD 12.61, n = 50
+
+## fig6
+
+mud experiment, Lineage area (µm²): median 321.30, IQR 264.69-372.69, mean 327.70, SD 84.70, n = 59
+mud experiment, Total NB area (µm²): median 69.93, IQR 53.86-87.70, mean 72.14, SD 22.83, n = 59
+mud experiment, Mean NB area (µm²/cell): median 42.07, IQR 28.87-55.75, mean 46.48, SD 21.48, n = 59
+mud experiment, Pros count (cells): median 33.00, IQR 22.00-47.50, mean 36.93, SD 20.64, n = 59
+mud experiment, NB count (cells): median 2.00, IQR 1.00-2.00, mean 1.80, SD 0.87, n = 59
+mud VCV=0 unregulated, Lineage area (µm²): median 4114.53, IQR 2533.77-5087.25, mean 4086.54, SD 2104.61, n = 50
+mud VCV=0 unregulated, Total NB area (µm²): median 2414.02, IQR 1351.87-2967.16, mean 2332.37, SD 1367.15, n = 50
+mud VCV=0 unregulated, Mean NB area (µm²/cell): median 108.12, IQR 107.50-108.60, mean 107.82, SD 1.40, n = 50
+mud VCV=0 unregulated, Pros count (cells): median 211.00, IQR 140.50-249.75, mean 199.72, SD 84.75, n = 50
+mud VCV=0 unregulated, NB count (cells): median 23.00, IQR 12.50-27.75, mean 21.62, SD 12.61, n = 50
+mud VCV=0 NB contact, Lineage area (µm²): median 753.84, IQR 666.47-869.06, mean 757.10, SD 160.55, n = 50
+mud VCV=0 NB contact, Total NB area (µm²): median 431.68, IQR 326.61-635.04, mean 473.18, SD 162.79, n = 50
+mud VCV=0 NB contact, Mean NB area (µm²/cell): median 107.23, IQR 106.57-108.04, mean 107.28, SD 1.35, n = 50
+mud VCV=0 NB contact, Pros count (cells): median 40.00, IQR 29.00-44.00, mean 35.58, SD 12.56, n = 50
+mud VCV=0 NB contact, NB count (cells): median 4.00, IQR 3.00-6.00, mean 4.42, SD 1.54, n = 50
+mud VCV=0 volume, Lineage area (µm²): median 3177.68, IQR 1808.64-4591.39, mean 3286.66, SD 1791.93, n = 50
+mud VCV=0 volume, Total NB area (µm²): median 1829.52, IQR 975.78-2701.87, mean 1923.73, SD 1135.59, n = 50
+mud VCV=0 volume, Mean NB area (µm²/cell): median 108.10, IQR 107.43-108.47, mean 107.63, SD 2.13, n = 50
+mud VCV=0 volume, Pros count (cells): median 152.00, IQR 90.25-196.25, mean 153.90, SD 74.36, n = 50
+mud VCV=0 volume, NB count (cells): median 17.00, IQR 10.00-25.00, mean 17.84, SD 10.45, n = 50
+mud VCV=1 unregulated, Lineage area (µm²): median 7372.35, IQR 4514.94-9989.80, mean 7345.81, SD 3456.19, n = 50
+mud VCV=1 unregulated, Total NB area (µm²): median 4028.35, IQR 2445.43-6019.88, mean 4260.22, SD 2267.74, n = 50
+mud VCV=1 unregulated, Mean NB area (µm²/cell): median 21.45, IQR 21.38-21.50, mean 21.49, SD 0.45, n = 50
+mud VCV=1 unregulated, Pros count (cells): median 1916.50, IQR 1218.50-2624.00, mean 1901.24, SD 966.62, n = 50
+mud VCV=1 unregulated, NB count (cells): median 187.50, IQR 114.25-280.75, mean 198.76, SD 105.86, n = 50
+mud VCV=1 NB contact, Lineage area (µm²): median 809.10, IQR 605.14-1090.46, mean 861.49, SD 323.46, n = 50
+mud VCV=1 NB contact, Total NB area (µm²): median 306.18, IQR 216.97-376.20, mean 326.22, SD 156.13, n = 50
+mud VCV=1 NB contact, Mean NB area (µm²/cell): median 23.31, IQR 21.78-25.00, mean 24.83, SD 6.15, n = 50
+mud VCV=1 NB contact, Pros count (cells): median 136.00, IQR 95.50-196.25, mean 152.42, SD 80.45, n = 50
+mud VCV=1 NB contact, NB count (cells): median 13.00, IQR 9.00-17.75, mean 14.22, SD 7.92, n = 50
+mud VCV=1 volume, Lineage area (µm²): median 323.46, IQR 275.02-367.38, mean 323.23, SD 71.41, n = 50
+mud VCV=1 volume, Total NB area (µm²): median 119.70, IQR 117.43-124.54, mean 122.23, SD 8.21, n = 50
+mud VCV=1 volume, Mean NB area (µm²/cell): median 40.00, IQR 34.75-56.99, mean 43.03, SD 11.20, n = 50
+mud VCV=1 volume, Pros count (cells): median 28.00, IQR 22.25-34.00, mean 28.42, SD 7.38, n = 50
+mud VCV=1 volume, NB count (cells): median 3.00, IQR 2.00-4.00, mean 3.08, SD 1.01, n = 50
+
+## fig7
+
+Lineages with more than one NB whose NBs are all connected.
+mud experiment: 29/34 = 85.3% (95% CI 68.9%-95.0%)
+J=60, reorientation 0°: 41/50 = 82.0% (95% CI 68.6%-91.4%); vs experiment, Fisher's exact p = 0.772
+J=60, reorientation 30°: 28/50 = 56.0% (95% CI 41.3%-70.0%); vs experiment, Fisher's exact p = 0.008
+J=60, reorientation 60°: 23/47 = 48.9% (95% CI 34.1%-63.9%); vs experiment, Fisher's exact p = 9.2e-04
+J=50, reorientation 0°: 44/50 = 88.0% (95% CI 75.7%-95.5%); vs experiment, Fisher's exact p = 0.751
+J=50, reorientation 30°: 32/50 = 64.0% (95% CI 49.2%-77.1%); vs experiment, Fisher's exact p = 0.046
+J=50, reorientation 60°: 27/47 = 57.4% (95% CI 42.2%-71.7%); vs experiment, Fisher's exact p = 0.008
+J=45, reorientation 0° (not shown in the figure): 46/50 = 92.0% (95% CI 80.8%-97.8%); vs experiment, Fisher's exact p = 0.475
+J=45, reorientation 30° (not shown in the figure): 31/50 = 62.0% (95% CI 47.2%-75.3%); vs experiment, Fisher's exact p = 0.027
+J=45, reorientation 60° (not shown in the figure): 29/47 = 61.7% (95% CI 46.4%-75.5%); vs experiment, Fisher's exact p = 0.025
+J=40, reorientation 0°: 44/50 = 88.0% (95% CI 75.7%-95.5%); vs experiment, Fisher's exact p = 0.751
+J=40, reorientation 30°: 42/50 = 84.0% (95% CI 70.9%-92.8%); vs experiment, Fisher's exact p = 1.000
+J=40, reorientation 60°: 39/47 = 83.0% (95% CI 69.2%-92.4%); vs experiment, Fisher's exact p = 1.000
+J=30, reorientation 0° (not shown in the figure): 45/50 = 90.0% (95% CI 78.2%-96.7%); vs experiment, Fisher's exact p = 0.517
+J=30, reorientation 30° (not shown in the figure): 43/50 = 86.0% (95% CI 73.3%-94.2%); vs experiment, Fisher's exact p = 1.000
+J=30, reorientation 60° (not shown in the figure): 41/47 = 87.2% (95% CI 74.3%-95.2%); vs experiment, Fisher's exact p = 1.000
+J=60, 50, 40, no reorientation 129/150 = 86.0% (95% CI 79.4%-91.1%) vs any 191/291 = 65.6% (95% CI 59.9%-71.1%): Fisher's exact p = 3.3e-06
+Reorientation 30° and 60° pooled, J=60 vs experiment: Fisher's exact p = 9.0e-04
+Reorientation 30° and 60° pooled, J=50 vs experiment: Fisher's exact p = 0.010
+Reorientation 30° and 60° pooled, J=45 vs experiment: Fisher's exact p = 0.011
+Reorientation 30° and 60° pooled, J=40 vs experiment: Fisher's exact p = 1.000
+Reorientation 30° and 60° pooled, J=30 vs experiment: Fisher's exact p = 1.000
+Reorientation 30° and 60° pooled, J=60 51/97 = 52.6% (95% CI 42.2%-62.8%) vs J=50 59/97 = 60.8% (95% CI 50.4%-70.6%): Fisher's exact p = 0.310
+Reorientation 30° and 60° pooled, J=50 59/97 = 60.8% (95% CI 50.4%-70.6%) vs J=40 81/97 = 83.5% (95% CI 74.6%-90.3%): Fisher's exact p = 6.9e-04
+Reorientation 30° and 60° pooled, J=60 51/97 = 52.6% (95% CI 42.2%-62.8%) vs J=40 81/97 = 83.5% (95% CI 74.6%-90.3%): Fisher's exact p = 6.0e-06
+Reorientation 30° and 60° pooled, J=50 59/97 = 60.8% (95% CI 50.4%-70.6%) vs J=45 60/97 = 61.9% (95% CI 51.4%-71.5%): Fisher's exact p = 1.000
+Reorientation 30° and 60° pooled, J=45 60/97 = 61.9% (95% CI 51.4%-71.5%) vs J=40 81/97 = 83.5% (95% CI 74.6%-90.3%): Fisher's exact p = 0.001
+Reorientation 30° and 60° pooled, J=40 81/97 = 83.5% (95% CI 74.6%-90.3%) vs J=30 84/97 = 86.6% (95% CI 78.2%-92.7%): Fisher's exact p = 0.688
+Trend across J=60, 50, 40, reorientation 0°: Cochran-Armitage z = 0.86, p = 0.387
+Trend across J=60, 50, 40, reorientation 30°: Cochran-Armitage z = 3.00, p = 0.003
+Trend across J=60, 50, 40, reorientation 60°: Cochran-Armitage z = 3.42, p = 6.3e-04
+Trend across J=60, 50, 40, reorientation 30° and 60° pooled: Cochran-Armitage z = 4.54, p = 5.8e-06
+
+## figS
+
+S2, WT experiment, Lineage area (µm²): median 428.00, IQR 381.04-509.83, mean 452.41, SD 105.90, n = 60
+S2, WT experiment, Total NB area (µm²): median 102.33, IQR 88.13-116.98, mean 104.29, SD 38.04, n = 60
+S2, WT experiment, Mean NB area (µm²/cell): median 102.33, IQR 88.13-116.98, mean 104.29, SD 38.04, n = 60
+S2, WT experiment, Pros count (cells): median 43.00, IQR 27.00-56.50, mean 44.93, SD 21.86, n = 60
+S2, WT experiment, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 60
+S2, WT VCV=0 unregulated, Lineage area (µm²): median 475.47, IQR 473.38-477.79, mean 475.69, SD 4.03, n = 50
+S2, WT VCV=0 unregulated, Total NB area (µm²): median 107.41, IQR 105.03-110.86, mean 107.70, SD 2.96, n = 50
+S2, WT VCV=0 unregulated, Mean NB area (µm²/cell): median 107.41, IQR 105.03-110.86, mean 107.70, SD 2.96, n = 50
+S2, WT VCV=0 unregulated, Pros count (cells): median 47.50, IQR 47.00-48.00, mean 47.40, SD 0.67, n = 50
+S2, WT VCV=0 unregulated, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+S2, WT VCV=0 NB contact, Lineage area (µm²): median 475.47, IQR 473.38-477.79, mean 475.69, SD 4.03, n = 50
+S2, WT VCV=0 NB contact, Total NB area (µm²): median 107.41, IQR 105.03-110.86, mean 107.70, SD 2.96, n = 50
+S2, WT VCV=0 NB contact, Mean NB area (µm²/cell): median 107.41, IQR 105.03-110.86, mean 107.70, SD 2.96, n = 50
+S2, WT VCV=0 NB contact, Pros count (cells): median 47.50, IQR 47.00-48.00, mean 47.40, SD 0.67, n = 50
+S2, WT VCV=0 NB contact, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+S2, WT VCV=0 volume, Lineage area (µm²): median 467.24, IQR 465.93-468.97, mean 467.29, SD 2.62, n = 50
+S2, WT VCV=0 volume, Total NB area (µm²): median 109.39, IQR 108.09-110.23, mean 108.92, SD 1.91, n = 50
+S2, WT VCV=0 volume, Mean NB area (µm²/cell): median 109.39, IQR 108.09-110.23, mean 108.92, SD 1.91, n = 50
+S2, WT VCV=0 volume, Pros count (cells): median 46.00, IQR 46.00-46.00, mean 45.84, SD 0.55, n = 50
+S2, WT VCV=0 volume, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+S2, WT VCV=1 unregulated, Lineage area (µm²): median 476.28, IQR 474.16-478.21, mean 476.15, SD 3.43, n = 50
+S2, WT VCV=1 unregulated, Total NB area (µm²): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+S2, WT VCV=1 unregulated, Mean NB area (µm²/cell): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+S2, WT VCV=1 unregulated, Pros count (cells): median 48.00, IQR 47.00-48.00, mean 47.44, SD 0.67, n = 50
+S2, WT VCV=1 unregulated, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+S2, WT VCV=1 NB contact, Lineage area (µm²): median 476.28, IQR 474.16-478.21, mean 476.15, SD 3.43, n = 50
+S2, WT VCV=1 NB contact, Total NB area (µm²): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+S2, WT VCV=1 NB contact, Mean NB area (µm²/cell): median 105.79, IQR 104.62-110.50, mean 107.33, SD 3.02, n = 50
+S2, WT VCV=1 NB contact, Pros count (cells): median 48.00, IQR 47.00-48.00, mean 47.44, SD 0.67, n = 50
+S2, WT VCV=1 NB contact, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+S2, WT VCV=1 volume, Lineage area (µm²): median 468.31, IQR 466.65-469.66, mean 468.14, SD 2.95, n = 50
+S2, WT VCV=1 volume, Total NB area (µm²): median 109.08, IQR 108.09-110.32, mean 108.84, SD 2.10, n = 50
+S2, WT VCV=1 volume, Mean NB area (µm²/cell): median 109.08, IQR 108.09-110.32, mean 108.84, SD 2.10, n = 50
+S2, WT VCV=1 volume, Pros count (cells): median 46.00, IQR 46.00-46.00, mean 45.86, SD 0.57, n = 50
+S2, WT VCV=1 volume, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00, n = 50
+S3, mud experiment: 54/59 lineages have all NBs connected, counting lineages with one NB as connected
+Symmetric NB divisions, simulated mud, vcv0_noreg: 1031/7654 = 13.47% (95% CI 12.71%-14.26%)
+Symmetric NB divisions, simulated mud, vcv0_nb_abm: 171/1161 = 14.73% (95% CI 12.74%-16.90%)
+Symmetric NB divisions, simulated mud, vcv0_vol_abm: 842/6123 = 13.75% (95% CI 12.90%-14.64%)
+Symmetric NB divisions, simulated mud, vcv1_noreg: 9888/71840 = 13.76% (95% CI 13.51%-14.02%)
+Symmetric NB divisions, simulated mud, vcv1_nb_abm: 661/4804 = 13.76% (95% CI 12.80%-14.77%)
+Symmetric NB divisions, simulated mud, vcv1_vol_abm: 104/879 = 11.83% (95% CI 9.77%-14.15%)
+Symmetric NB divisions, simulated WT with the mud size rule, vcv1_noreg: 0/1327 = 0.00% (95% CI 0.00%-0.28%)
