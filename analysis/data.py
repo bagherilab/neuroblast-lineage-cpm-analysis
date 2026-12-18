@@ -39,11 +39,6 @@ def simulated(condition: str, rule: str) -> pd.DataFrame:
     return selected.sort_values("seed").reset_index(drop=True)
 
 
-def was_run(condition: str, rule: str) -> bool:
-    table = _simulations()
-    return ((table["condition"] == condition) & (table["rule"] == rule)).any()
-
-
 def experimental(genotype: str) -> pd.DataFrame:
     """Measurements of the experimental lineages of one genotype ("wt" or "mudmut")."""
     table = _experiments()

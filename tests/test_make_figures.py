@@ -38,16 +38,6 @@ def test_only_makes_the_requested_figure(tmp_path):
 
 
 @pytest.mark.skipif(not HAS_DATA, reason="needs the downloaded data")
-def test_fig7_works_without_the_extra_conditions(monkeypatch):
-    from analysis import data
-    from analysis.plotting import fig7
-    table = data._simulations()
-    monkeypatch.setattr(data, "_simulations", lambda: table[~table["condition"].str.contains("adh45|adh30")])
-    lines = "\n".join(fig7.statistics())
-    assert "J=40" in lines and "J=45" not in lines and "J=30" not in lines
-
-
-@pytest.mark.skipif(not HAS_DATA, reason="needs the downloaded data")
 def test_turned_lineages_still_fit_their_outline():
     import numpy as np
     from matplotlib.path import Path as Shape

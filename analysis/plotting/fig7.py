@@ -131,11 +131,6 @@ def make() -> dict[str, Figure]:
 
 # --- statistics
 
-def _was_run(adhesion: int) -> bool:
-    """Whether the conditions that are not plotted are there; run_simulations.sh leaves them out by default."""
-    return all(data.was_run(condition(adhesion, sd), RULE) for sd in REORIENTATION)
-
-
 def _share(counts: tuple[int, int]) -> str:
     low, high = stats.clopper_pearson(*counts)
     return f"{counts[0]}/{counts[1]} = {counts[0] / counts[1]:.1%} (95% CI {low:.1%}-{high:.1%})"
@@ -152,22 +147,18 @@ def _total(counts) -> tuple[int, int]:
 
 def statistics() -> list[str]:
     measured = connected_lineages(data.experimental("mudmut"))
-    adhesions = [j for j in (60, 50, 45, 40, 30) if j in ADHESION or _was_run(j)]
     counts = {(j, sd): connected_lineages(data.simulated(condition(j, sd), RULE))
-              for j in adhesions for sd in REORIENTATION}
+              for j in ADHESION for sd in REORIENTATION}
     lines = ["Lineages with more than one NB whose NBs are all connected.", f"mud experiment: {_share(measured)}"]
     for (j, sd), count in counts.items():
-        shown = "" if j in ADHESION else " (not shown in the figure)"
-        lines.append(f"J={j}, reorientation {sd}°{shown}: {_share(count)}; vs experiment, {_compare(count, measured)}")
+        lines.append(f"J={j}, reorientation {sd}°: {_share(count)}; vs experiment, {_compare(count, measured)}")
     still = _total(counts[j, 0] for j in ADHESION)
     moving = _total(counts[j, sd] for j in ADHESION for sd in REORIENTATION if sd)
     lines.append(f"J=60, 50, 40, no reorientation {_share(still)} vs any {_share(moving)}: {_compare(still, moving)}")
-    pooled = {j: _total([counts[j, 30], counts[j, 60]]) for j in adhesions}
+    pooled = {j: _total([counts[j, 30], counts[j, 60]]) for j in ADHESION}
     for j, count in pooled.items():
         lines.append(f"Reorientation 30° and 60° pooled, J={j} vs experiment: {_compare(count, measured)}")
-    for first, second in ((60, 50), (50, 40), (60, 40), (50, 45), (45, 40), (40, 30)):
-        if first not in pooled or second not in pooled:
-            continue
+    for first, second in ((60, 50), (50, 40), (60, 40)):
         lines.append(f"Reorientation 30° and 60° pooled, J={first} {_share(pooled[first])} vs J={second} "
                      f"{_share(pooled[second])}: {_compare(pooled[first], pooled[second])}")
     trends = [(f"{sd}°", [counts[j, sd] for j in ADHESION]) for sd in REORIENTATION]
