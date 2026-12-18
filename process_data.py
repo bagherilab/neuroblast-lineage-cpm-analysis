@@ -13,20 +13,20 @@ from analysis.experimental import pipeline
 
 
 def process_simulations(workers: int | None) -> None:
-    table = load_simulations(include_extra=True).drop_duplicates(["condition", "rule"])
+    table = load_simulations().drop_duplicates(["condition", "rule"])
     found, missing = [], []
     for row in table.itertuples():
         seeds = simulations.list_seeds(row.condition, row.rule)
-        (found if seeds else missing).append((row.condition, row.rule, row.shown))
+        (found if seeds else missing).append((row.condition, row.rule))
         if 0 < len(seeds) < 50:
             print(f"Only {len(seeds)} of 50 simulations found for {row.condition} / {row.rule}.")
     if not found:
         sys.exit(f"No simulations in {paths.SIMULATIONS}.\n"
                  "Run ./run_simulations.sh or python download_data.py first.")
-    for condition, rule, shown in missing:
-        print(f"Not found{'' if shown else ' (not plotted in the paper)'}: {condition} / {rule}")
+    for condition, rule in missing:
+        print(f"Not found: {condition} / {rule}")
 
-    measured = metrics.measure_all([pair[:2] for pair in found], workers)
+    measured = metrics.measure_all(found, workers)
     paths.PROCESSED_SIM.mkdir(parents=True, exist_ok=True)
     output = paths.PROCESSED_SIM / "metrics.csv"
     measured.to_csv(output, index=False)

@@ -46,7 +46,7 @@ def read_snapshot(condition: str, rule: str, seed: int) -> tuple[list[dict], lis
 @lru_cache(maxsize=None)
 def grid_size(condition: str, rule: str) -> int:
     """Width of the simulation grid, from the setup file."""
-    table = load_simulations(include_extra=True)
+    table = load_simulations()
     match = table[(table["condition"] == condition) & (table["rule"] == rule)]
     if match.empty:
         raise ValueError(f"{condition} / {rule} is not in simulation_setup_files/simulations.csv")

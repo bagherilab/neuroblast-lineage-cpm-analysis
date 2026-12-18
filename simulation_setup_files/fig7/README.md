@@ -4,10 +4,4 @@
 
 As in Figure 6, a new NB's apical axis is also rotated after a symmetric division (SD 30°). This is the same in every setup here, so it is not in the file names.
 
-| NB–NB adhesion (*J*) | Plotted | Run, not plotted |
-|---|---|---|
-| 60 | 0°, 30°, 60° | 90° |
-| 50 | 0°, 30°, 60° | 15°, 45°, 90° |
-| 40 | 0°, 30°, 60° | 15°, 45°, 90° |
-
-`./run_simulations.sh --only fig7` runs the nine plotted conditions. Add `--include-extra` to run all 16.
+There are nine setups: *J* = 60, 50 and 40, each with a reorientation SD of 0°, 30° and 60°.

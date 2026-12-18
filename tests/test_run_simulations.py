@@ -51,7 +51,7 @@ def run(tmp_path):
 
 
 @pytest.mark.parametrize("args, count", [
-    ([], 38), (["--include-extra"], 45), (["--only", "fig4"], 17), (["--only", "fig7"], 9),
+    ([], 38), (["--only", "fig4"], 17), (["--only", "fig7"], 9),
     (["--only", "fig1,fig5"], 2),
 ])
 def test_dry_run_lists_each_simulation_once(run, args, count):

@@ -3,7 +3,6 @@
 #
 # Usage: ./run_simulations.sh [options]
 #   --only FIG[,FIG]   only the simulations these figures use, e.g. --only fig2,figS
-#   --include-extra    also run the Figure 7 conditions that are not plotted
 #   --parallel N       setup files to run at the same time (default 4)
 #   --jar FILE         the ARCADE jar (default: $ARCADE_JAR)
 #   --dry-run          list what would run, then stop
@@ -58,7 +57,6 @@ if [[ "${1:-}" == "--run-one" ]]; then
 fi
 
 ONLY=""
-EXTRA=0
 PARALLEL=4
 JAR="${ARCADE_JAR:-}"
 OUTPUT="${NEUROBLAST_DATA:-$ROOT/data}/simulations"
@@ -70,7 +68,6 @@ while [[ $# -gt 0 ]]; do
     esac
     case "$1" in
         --only)          ONLY="$2"; shift 2 ;;
-        --include-extra) EXTRA=1; shift ;;
         --parallel)      PARALLEL="$2"; shift 2 ;;
         --jar)           JAR="$2"; shift 2 ;;
         --dry-run)       DRY_RUN=1; shift ;;
@@ -86,9 +83,9 @@ for figure in ${ONLY//,/ }; do
     [[ " $FIGURES " == *" $figure "* ]] || stop "Unknown figure: $figure. Choose from $FIGURES."
 done
 
-# Columns: figure,panel,condition,rule,setup_file,initial_cells,output_folder,shown
-SELECTED="$(awk -F, -v only=",$ONLY," -v extra="$EXTRA" '
-    NR > 1 && (only == ",," || index(only, "," $1 ",")) && (extra || $8 == "yes") && !seen[$5]++ {
+# Columns: figure,panel,condition,rule,setup_file,initial_cells,output_folder
+SELECTED="$(awk -F, -v only=",$ONLY," '
+    NR > 1 && (only == ",," || index(only, "," $1 ",")) && !seen[$5]++ {
         print $5 "," $6 "," $7
     }' "$ROOT/simulation_setup_files/simulations.csv")"
 

@@ -14,7 +14,7 @@ Each `.xml` file is one ARCADE setup: one set of rules, run with 50 random seeds
 | `figS/` | Simulations used only in the supplement or text |
 | `initial_cells/` | The starting cell for each size of simulation space |
 
-`simulations.csv` lists every simulation: the figure and panels that use it, its setup file, its starting cell and its output folder. Simulations marked `no` under `shown` were run but not plotted.
+`simulations.csv` lists every simulation: the figure and panels that use it, its setup file, its starting cell and its output folder.
 
 ## File names
 

@@ -46,7 +46,7 @@ Text in the figures looks slightly different, because Docker uses Liberation San
 ## Make the figures
 
 ```bash
-python download_data.py      # about 176 MB, into data/
+python download_data.py      # about 167 MB, into data/
 python make_figures.py       # all panels, into figures/
 python make_figures.py --only fig2,figS
 ```
@@ -98,7 +98,7 @@ python make_figures.py                          # replaces the files in figures/
 
 Run `unset NEUROBLAST_DATA` to go back to the paper's data, and set `NEUROBLAST_FIGURES` to save panels in another folder.
 
-There are 38 setups with 50 simulations each. On an Apple silicon Mac most simulations took a little over a minute, and one with a large lineage took six, so expect over a day of computing in total. If a run is stopped, start it again and it will skip the finished setups. `--include-extra` adds the Figure 7 conditions that were run but not plotted.
+There are 38 setups with 50 simulations each. On an Apple silicon Mac most simulations took a little over a minute, and one with a large lineage took six, so expect over a day of computing in total. If a run is stopped, start it again and it will skip the finished setups.
 
 Each simulation has its own random seed, so results can be compared with the paper's files one by one.
 

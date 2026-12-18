@@ -4,7 +4,7 @@ The data is not stored in git. `python download_data.py` downloads it from Zenod
 
 | Archive | Size | Unpacks to | Needed for |
 |---|---|---|---|
-| `simulations` | 85 MB | `simulations/`, `processed/simulations/` | figures |
+| `simulations` | 76 MB | `simulations/`, `processed/simulations/` | figures |
 | `experimental` | 91 MB | `processed/experimental/` | figures |
 | `raw-experimental` | 314 MB | `raw_experimental/` (2 GB) | redoing the experimental processing |
 
