@@ -155,6 +155,8 @@ def statistics() -> list[str]:
     still = _total(counts[j, 0] for j in ADHESION)
     moving = _total(counts[j, sd] for j in ADHESION for sd in REORIENTATION if sd)
     lines.append(f"J=60, 50, 40, no reorientation {_share(still)} vs any {_share(moving)}: {_compare(still, moving)}")
+    for sd in REORIENTATION[1:]:
+        lines.append(f"J=60, 50, 40, reorientation {sd}°: {_share(_total(counts[j, sd] for j in ADHESION))}")
     pooled = {j: _total([counts[j, 30], counts[j, 60]]) for j in ADHESION}
     for j, count in pooled.items():
         lines.append(f"Reorientation 30° and 60° pooled, J={j} vs experiment: {_compare(count, measured)}")
