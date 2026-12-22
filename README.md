@@ -1,8 +1,6 @@
 # neuroblast-lineage-cpm-analysis
 
-Simulation setups, analysis and figure code for a cellular Potts model (CPM) of *Drosophila* neuroblast (NB) lineages, accompanying the preprint
-
-> TODO: ADD PREPRINT TITLE AND LINK
+Simulation setups, analysis and figure code for a cellular Potts model (CPM) of *Drosophila* neuroblast (NB) lineages, accompanying the preprint "A calibrated Cellular Potts Model identifies how rules governing division geometry and size-dependent growth impact *Drosophila* neuroblast lineage morphology".
 
 The model asks what components of NB division establish and maintain the NB's peripheral position in its lineage, what limits the growth of *mud* mutant lineages, and what contributes to the experimentally observed rate of NB adjacency in *mud* mutant lineages. Simulated lineages are compared with segmented images of real ones.
 
