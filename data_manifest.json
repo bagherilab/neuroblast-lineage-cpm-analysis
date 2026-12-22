@@ -3,18 +3,18 @@
     "file": "neuroblast-cpm-simulations.tar.gz",
     "size": 76158587,
     "sha256": "78fc32a6a9df9baa971880c9877fac48ec298a2813c57a06ee937e03a2cac97c",
-    "url": null
+    "url": "https://zenodo.org/records/25342883/files/neuroblast-cpm-simulations.tar.gz?download=1"
   },
   "experimental": {
     "file": "neuroblast-cpm-experimental.tar.gz",
     "size": 91330639,
     "sha256": "6b792436f9c116c7baa8d0713347b18e12296604e9381d7e2f7469d6a0a88624",
-    "url": null
+    "url": "https://zenodo.org/records/25342883/files/neuroblast-cpm-experimental.tar.gz?download=1"
   },
   "raw-experimental": {
     "file": "neuroblast-cpm-raw-experimental.tar.gz",
     "size": 314250168,
     "sha256": "879350bf7651c1a22e73b76f3d7ac6234be1038617d485db3a89f0455a9e4fe5",
-    "url": null
+    "url": "https://zenodo.org/records/25342883/files/neuroblast-cpm-raw-experimental.tar.gz?download=1"
   }
 }

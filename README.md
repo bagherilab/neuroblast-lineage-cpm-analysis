@@ -6,6 +6,8 @@ Simulation setups, analysis and figure code for a cellular Potts model (CPM) of 
 
 The model asks what components of NB division establish and maintain the NB's peripheral position in its lineage, what limits the growth of *mud* mutant lineages, and what contributes to the experimentally observed rate of NB adjacency in *mud* mutant lineages. Simulated lineages are compared with segmented images of real ones.
 
+The data (simulation output and segmented images) is on Zenodo: [10.5281/zenodo.25342883](https://doi.org/10.5281/zenodo.25342883).
+
 The model itself is merged into [ARCADE](https://github.com/bagherilab/ARCADE), an agent-based modeling framework.
 
 ## Installation

@@ -1,6 +1,6 @@
 # Data
 
-The data is not stored in git. `python download_data.py` downloads it from Zenodo.
+The data is not stored in git. `python download_data.py` downloads it from Zenodo: [10.5281/zenodo.25342883](https://doi.org/10.5281/zenodo.25342883).
 
 | Archive | Size | Unpacks to | Needed for |
 |---|---|---|---|
