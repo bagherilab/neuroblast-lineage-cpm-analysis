@@ -148,8 +148,7 @@ def examples() -> Figure:
         ax.set_title(name, pad=8)
     for vcv, ax in enumerate(axes[:, 0]):
         box = ax.get_position()
-        fig.text(box.x0 - 0.02, (box.y0 + box.y1) / 2, f"VCV={vcv}", ha="right", va="center", fontsize=style.TITLE,
-                 fontweight="bold")
+        fig.text(box.x0 - 0.02, (box.y0 + box.y1) / 2, f"VCV={vcv}", ha="right", va="center", fontsize=style.TITLE)
     fig.subplots_adjust(left=0.14, right=0.995, top=0.93, bottom=0.08, wspace=0.04, hspace=0.20)
     return fig
 

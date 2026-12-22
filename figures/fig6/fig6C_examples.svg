@@ -163,10 +163,10 @@ iVBORw0KGgoAAAANSUhEUgAAA2YAAANmCAYAAACR1Zj+AAAaJ0lEQVR4nO3dMY7k1rlA4WlDa1CkXAuS
    <g id="matplotlib.axis_12"/>
   </g>
   <g id="text_10">
-   <text style="font-weight: 700; font-size: 20px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="71.128125" y="156.2" transform="rotate(-0 71.128125 156.2)">VCV=0</text>
+   <text style="font-size: 20px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="71.128125" y="156.185937" transform="rotate(-0 71.128125 156.185937)">VCV=0</text>
   </g>
   <g id="text_11">
-   <text style="font-weight: 700; font-size: 20px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="71.128125" y="383" transform="rotate(-0 71.128125 383)">VCV=1</text>
+   <text style="font-size: 20px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="71.128125" y="382.985937" transform="rotate(-0 71.128125 382.985937)">VCV=1</text>
   </g>
  </g>
  <defs>
