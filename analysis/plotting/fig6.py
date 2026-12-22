@@ -146,9 +146,11 @@ def examples() -> Figure:
         ax.xaxis.set_label_coords(0.5, -0.03)
     for ax, name in zip(axes[0], ("unregulated", "NB contact", "volume")):
         ax.set_title(name, pad=8)
+    # 16.6 rather than style.TITLE: panel C is scaled up about 1.2x more than panel A in the assembled figure,
+    # so this matches the size of "VCV = 0" and "VCV = 1" in panel A.
     for vcv, ax in enumerate(axes[:, 0]):
         box = ax.get_position()
-        fig.text(box.x0 - 0.02, (box.y0 + box.y1) / 2, f"VCV={vcv}", ha="right", va="center", fontsize=style.TITLE)
+        fig.text(box.x0 - 0.02, (box.y0 + box.y1) / 2, f"VCV={vcv}", ha="right", va="center", fontsize=16.6)
     fig.subplots_adjust(left=0.14, right=0.995, top=0.93, bottom=0.08, wspace=0.04, hspace=0.20)
     return fig
 
