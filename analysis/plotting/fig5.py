@@ -72,11 +72,11 @@ def groups() -> list[tuple[str, str, object]]:
             ("mud sim", style.DARK_FILL, data.simulated(*MUD))]
 
 
-def label_groups(ax: plt.Axes, title: str, unit: str) -> None:
+def label_groups(ax: plt.Axes, title: str, unit: str, **title_style) -> None:
     """Axis labels shared by panel D and Figure S1, with experiments in red."""
     names = [name for name, _, _ in groups()]
     ax.set_xticks(range(1, len(names) + 1), names)
-    ax.set_title(title, pad=10)
+    ax.set_title(title, pad=10, **title_style)
     ax.set_ylabel(unit)
     style.clean_axis(ax)
     ax.tick_params(axis="x", pad=2)
@@ -92,7 +92,7 @@ def endpoint_metrics() -> Figure:
     for ax, (metric, title, unit) in zip(axes, data.CALIBRATION_METRICS):
         numbers = [data.values(table, metric) for _, _, table in groups()]
         drawing.box_plot(ax, numbers, [1, 2, 3, 4], 0.62, [color for _, color, _ in groups()])
-        label_groups(ax, title, unit)
+        label_groups(ax, title, unit, fontsize=style.TITLE - 2, fontweight="bold")
     return fig
 
 

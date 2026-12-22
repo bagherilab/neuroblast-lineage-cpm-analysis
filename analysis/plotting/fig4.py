@@ -13,21 +13,21 @@ from analysis.plotting.rules import BASELINE, SAVE_OPTIONS, TEXT, TICK  # noqa: 
 
 # Title, axis label, relative width, then the condition, tick label and color of each box.
 GROUPS = [
-    ("Apical axis\nreorientation", "Reorientation σ (°)", 4.6, [
-        (BASELINE, "Base", "#F2F2F2"), (f"{BASELINE}_reorientMean0Stdev15", "15", "#D9D9D9"),
+    ("Apical axis\nreorientation", "reorientation σ (°)", 4.6, [
+        (BASELINE, "base", "#F2F2F2"), (f"{BASELINE}_reorientMean0Stdev15", "15", "#D9D9D9"),
         (f"{BASELINE}_reorientMean0Stdev30", "30", "#9E9E9E"), (f"{BASELINE}_reorientMean0Stdev45", "45", "#595959")]),
-    ("Persistent apical\naxis rotation", "Rotation (°/division)", 4.6, [
-        (BASELINE, "Base", "#F2F2F2"), (f"{BASELINE}_reorientMean5Stdev0", "5", "#D9D9D9"),
+    ("Persistent apical\naxis rotation", "rotation (°/division)", 4.6, [
+        (BASELINE, "base", "#F2F2F2"), (f"{BASELINE}_reorientMean5Stdev0", "5", "#D9D9D9"),
         (f"{BASELINE}_reorientMean10Stdev0", "10", "#9E9E9E"), (f"{BASELINE}_reorientMean15Stdev0", "15", "#595959")]),
-    ("Division orientation\nrange", "Division orientation σ (°)", 5.4, [
-        (BASELINE, "Base", "#F2F2F2"), ("wt_divMean0Stdev24", "24", "#E3E3E3"), ("wt_divMean0Stdev41", "41", "#CCCCCC"),
+    ("Division orientation\nrange", "division orientation σ (°)", 5.4, [
+        (BASELINE, "base", "#F2F2F2"), ("wt_divMean0Stdev24", "24", "#E3E3E3"), ("wt_divMean0Stdev41", "41", "#CCCCCC"),
         ("wt_divMean0Stdev57", "57", "#A8A8A8"), ("wt_divMean0Stdev74", "74", "#7A7A7A"),
         ("wt_divMean0Stdev90", "90", "#4D4D4D")]),
     ("Differentiation\nrule (50% offset)", "NB identity", 4.9, [
         (f"{BASELINE}_yoffset50", "apical", "#B5B5B5"), (f"{BASELINE}_yoffset50_apicalgmc", "basal", "#797979"),
         (f"{BASELINE}_yoffset50_randomnb", "random", "#3E3E3E")]),
-    ("Offset shift", "Division offset", 4.6, [
-        (BASELINE, "Base", "#F2F2F2"), (f"{BASELINE}_yoffset50", "50%", "#B5B5B5"),
+    ("Offset shift", "division offset", 4.6, [
+        (BASELINE, "base", "#F2F2F2"), (f"{BASELINE}_yoffset50", "50%", "#B5B5B5"),
         (f"{BASELINE}_yoffset22", "22%", "#797979"), (f"{BASELINE}_yoffset7", "7%", "#3E3E3E")]),
 ]
 

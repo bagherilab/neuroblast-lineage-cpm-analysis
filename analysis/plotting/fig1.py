@@ -89,7 +89,8 @@ def calibration() -> Figure:
         spread = high - low if not np.isclose(low, high) else max(1.0, abs(high))
         pad = 0.18 if not np.isclose(low, high) else 0.3
         top = highest[metric] + 0.10 * spread if metric in highest else high + 0.28 * spread
-        ax.set(xlim=(0.45, 2.55), ylim=(low - pad * spread, top), title=title, ylabel=unit)
+        ax.set(xlim=(0.45, 2.55), ylim=(low - pad * spread, top), ylabel=unit)
+        ax.set_title(title, fontsize=style.TITLE - 2, fontweight="bold")
         ax.set_xticks([1, 2], ["Exp", "Sim"])
         style.clean_axis(ax)
         ax.spines["bottom"].set_visible(False)

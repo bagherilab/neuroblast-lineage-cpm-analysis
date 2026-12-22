@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="442.7475pt" height="465.600714pt" viewBox="0 0 442.7475 465.600714" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="444.740625pt" height="465.600714pt" viewBox="0 0 444.740625 465.600714" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -21,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 465.600714 
-L 442.7475 465.600714 
-L 442.7475 -0 
+L 444.740625 465.600714 
+L 444.740625 -0 
 L 0 -0 
 z
 " style="fill: #ffffff"/>
@@ -94,7 +94,7 @@ iVBORw0KGgoAAAANSUhEUgAAAcMAAAIDCAYAAAB4hnX3AAAPBElEQVR4nO3dPY4kWRmFYQrNGrDwWdDg
    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="154.83375" y="79.326562" transform="rotate(-0 154.83375 79.326562)">(baseline)</text>
   </g>
   <g id="text_5">
-   <text style="font-weight: 700; font-size: 24px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="262.83375" y="24.37875" transform="rotate(-0 262.83375 24.37875)">apical-axis reorientation stdev</text>
+   <text style="font-weight: 700; font-size: 24px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="262.83375" y="24.37875" transform="rotate(-0 262.83375 24.37875)">Apical-axis reorientation stdev</text>
   </g>
   <g id="text_6">
    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end" x="92.19375" y="142.332098" transform="rotate(-0 92.19375 142.332098)">J=60</text>

@@ -74,7 +74,7 @@ def examples() -> Figure:
     for box, sd in zip(boxes, REORIENTATION):
         fig.text((box.x0 + box.x1) / 2, box.y1 + points(27), f"{sd}°", fontsize=24, **text)
     fig.text((boxes[0].x0 + boxes[0].x1) / 2, boxes[0].y1 + points(5), "(baseline)", fontsize=18, **text)
-    fig.text((boxes[0].x0 + boxes[-1].x1) / 2, boxes[0].y1 + points(27 + 32), "apical-axis reorientation stdev",
+    fig.text((boxes[0].x0 + boxes[-1].x1) / 2, boxes[0].y1 + points(27 + 32), "Apical-axis reorientation stdev",
              fontsize=24, **text)
     text = {"fontweight": "bold", "ha": "right", "va": "center"}
     for ax, (j, name) in zip(axes[:, 0], ADHESION.items()):

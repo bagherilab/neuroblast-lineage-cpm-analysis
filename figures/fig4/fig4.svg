@@ -53,7 +53,7 @@ L 131.738477 90.541205
     <g id="xtick_1">
      <g id="line2d_2"/>
      <g id="text_1">
-      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="61.82731" y="163.96625" transform="rotate(-0 61.82731 163.96625)">Base</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="61.82731" y="163.96625" transform="rotate(-0 61.82731 163.96625)">base</text>
      </g>
     </g>
     <g id="xtick_2">
@@ -75,7 +75,7 @@ L 131.738477 90.541205
      </g>
     </g>
     <g id="text_5">
-     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="91.789238" y="174.107969" transform="rotate(-0 91.789238 174.107969)">Reorientation σ (°)</text>
+     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="91.789238" y="174.107969" transform="rotate(-0 91.789238 174.107969)">reorientation σ (°)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -341,7 +341,7 @@ L 221.683318 90.541205
     <g id="xtick_5">
      <g id="line2d_37"/>
      <g id="text_13">
-      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="151.772151" y="163.96625" transform="rotate(-0 151.772151 163.96625)">Base</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="151.772151" y="163.96625" transform="rotate(-0 151.772151 163.96625)">base</text>
      </g>
     </g>
     <g id="xtick_6">
@@ -363,7 +363,7 @@ L 221.683318 90.541205
      </g>
     </g>
     <g id="text_17">
-     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="181.73408" y="174.107969" transform="rotate(-0 181.73408 174.107969)">Rotation (°/division)</text>
+     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="181.73408" y="174.107969" transform="rotate(-0 181.73408 174.107969)">rotation (°/division)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
@@ -605,7 +605,7 @@ L 325.523547 90.541205
     <g id="xtick_9">
      <g id="line2d_72"/>
      <g id="text_19">
-      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="239.545838" y="163.96625" transform="rotate(-0 239.545838 163.96625)">Base</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="239.545838" y="163.96625" transform="rotate(-0 239.545838 163.96625)">base</text>
      </g>
     </g>
     <g id="xtick_10">
@@ -639,7 +639,7 @@ L 325.523547 90.541205
      </g>
     </g>
     <g id="text_25">
-     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="278.626615" y="174.107969" transform="rotate(-0 278.626615 174.107969)">Division orientation σ (°)</text>
+     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="278.626615" y="174.107969" transform="rotate(-0 278.626615 174.107969)">division orientation σ (°)</text>
     </g>
    </g>
    <g id="matplotlib.axis_6">
@@ -1173,7 +1173,7 @@ L 510.624 90.541205
     <g id="xtick_18">
      <g id="line2d_148"/>
      <g id="text_32">
-      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="440.712833" y="163.96625" transform="rotate(-0 440.712833 163.96625)">Base</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="440.712833" y="163.96625" transform="rotate(-0 440.712833 163.96625)">base</text>
      </g>
     </g>
     <g id="xtick_19">
@@ -1195,7 +1195,7 @@ L 510.624 90.541205
      </g>
     </g>
     <g id="text_36">
-     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="470.674762" y="173.998281" transform="rotate(-0 470.674762 173.998281)">Division offset</text>
+     <text style="font-size: 9px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="470.674762" y="173.998281" transform="rotate(-0 470.674762 173.998281)">division offset</text>
     </g>
    </g>
    <g id="matplotlib.axis_10">
