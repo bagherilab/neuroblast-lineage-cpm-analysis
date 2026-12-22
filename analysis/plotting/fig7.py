@@ -113,7 +113,7 @@ def connectivity() -> Figure:
         ax.text(group * 3.6 + 1, -0.105, f"J={j}\n{name}", transform=ax.get_xaxis_transform(), ha="center", va="top",
                 fontsize=21, color=INK, linespacing=1.05)
     ax.plot([6.0, 6.7], [36, 36], color=style.EXPERIMENT, linestyle="--", linewidth=1.4, clip_on=False)
-    ax.text(6.85, 36, "experimental mud", ha="left", va="center", fontsize=17, color=style.EXPERIMENT)
+    ax.text(6.85, 36, "experimental $\\mathit{mud}$", ha="left", va="center", fontsize=17, color=style.EXPERIMENT)
     ax.set_xticks(ticks, [f"{sd}°" for sd in REORIENTATION] * len(ADHESION))
     ax.tick_params(axis="x", length=0)
     ax.set_xlim(-0.55, 9.75)

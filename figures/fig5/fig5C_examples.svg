@@ -218,29 +218,37 @@ L 788.641595 445.782857
   </g>
   <g id="text_19">
    <text style="font-size: 20px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(32.209688 171.418304) rotate(-90)">experimental</text>
-   <!-- $\mathit{mudmut}$ -->
-   <g transform="translate(53.363438 156.671429) rotate(-90)">
+   <!-- $\mathit{mud}$ mutant -->
+   <g transform="translate(53.363438 167.071429) rotate(-90)">
     <text>
-     <tspan x="0" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">m</tspan>
-     <tspan x="19.482422" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">u</tspan>
-     <tspan x="32.158203" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">d</tspan>
-     <tspan x="44.853516" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">m</tspan>
-     <tspan x="64.335938" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">u</tspan>
-     <tspan x="77.011719" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">t</tspan>
+     <tspan x="0" y="-0.6875" style="font-style: italic; font-size: 20px; font-family: 'Arial'">m</tspan>
+     <tspan x="16.660156" y="-0.6875" style="font-style: italic; font-size: 20px; font-family: 'Arial'">u</tspan>
+     <tspan x="27.783203" y="-0.6875" style="font-style: italic; font-size: 20px; font-family: 'Arial'">d</tspan>
+     <tspan x="38.90625" y="-0.6875" style="font-size: 20px; font-family: 'Arial'"> </tspan>
+     <tspan x="44.462891" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">m</tspan>
+     <tspan x="61.123047" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">u</tspan>
+     <tspan x="72.246094" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">t</tspan>
+     <tspan x="77.802734" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">a</tspan>
+     <tspan x="88.925781" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">n</tspan>
+     <tspan x="100.048828" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">t</tspan>
     </text>
    </g>
   </g>
   <g id="text_20">
    <text style="font-size: 20px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(21.515625 392.303884) rotate(-90)">simulated</text>
-   <!-- $\mathit{mudmut}$ -->
-   <g transform="translate(42.669375 392.008571) rotate(-90)">
+   <!-- $\mathit{mud}$ mutant -->
+   <g transform="translate(42.669375 402.408571) rotate(-90)">
     <text>
-     <tspan x="0" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">m</tspan>
-     <tspan x="19.482422" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">u</tspan>
-     <tspan x="32.158203" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">d</tspan>
-     <tspan x="44.853516" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">m</tspan>
-     <tspan x="64.335938" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">u</tspan>
-     <tspan x="77.011719" y="-0.796875" style="font-style: oblique; font-size: 20px; font-family: 'DejaVu Sans'">t</tspan>
+     <tspan x="0" y="-0.6875" style="font-style: italic; font-size: 20px; font-family: 'Arial'">m</tspan>
+     <tspan x="16.660156" y="-0.6875" style="font-style: italic; font-size: 20px; font-family: 'Arial'">u</tspan>
+     <tspan x="27.783203" y="-0.6875" style="font-style: italic; font-size: 20px; font-family: 'Arial'">d</tspan>
+     <tspan x="38.90625" y="-0.6875" style="font-size: 20px; font-family: 'Arial'"> </tspan>
+     <tspan x="44.462891" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">m</tspan>
+     <tspan x="61.123047" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">u</tspan>
+     <tspan x="72.246094" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">t</tspan>
+     <tspan x="77.802734" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">a</tspan>
+     <tspan x="88.925781" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">n</tspan>
+     <tspan x="100.048828" y="-0.6875" style="font-size: 20px; font-family: 'Arial'">t</tspan>
     </text>
    </g>
    <text style="font-size: 20px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif" transform="translate(63.823125 402.325759) rotate(-90)">unregulated</text>

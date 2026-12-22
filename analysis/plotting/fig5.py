@@ -57,7 +57,7 @@ def examples() -> Figure:
         ax.xaxis.set_label_coords(0.5, 0.03)
 
     fig.subplots_adjust(left=0.07, right=0.99, top=0.98, bottom=0.18, hspace=0.10)
-    names = ("experimental\n$\\mathit{mudmut}$", "simulated\n$\\mathit{mudmut}$\nunregulated")
+    names = ("experimental\n$\\mathit{mud}$ mutant", "simulated\n$\\mathit{mud}$ mutant\nunregulated")
     for row, name in zip(axes, names):
         box = row[0].get_position()
         fig.text(0.028, (box.y0 + box.y1) / 2, name, rotation=90, ha="center", va="center", fontsize=style.TITLE)
@@ -75,7 +75,7 @@ def groups() -> list[tuple[str, str, object]]:
 def label_groups(ax: plt.Axes, title: str, unit: str, **title_style) -> None:
     """Axis labels shared by panel D and Figure S1, with experiments in red."""
     names = [name for name, _, _ in groups()]
-    ax.set_xticks(range(1, len(names) + 1), names)
+    ax.set_xticks(range(1, len(names) + 1), [name.replace("mud", "$\\mathit{mud}$") for name in names])
     ax.set_title(title, pad=10, **title_style)
     ax.set_ylabel(unit)
     style.clean_axis(ax)

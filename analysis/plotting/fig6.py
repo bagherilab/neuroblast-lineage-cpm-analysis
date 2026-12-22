@@ -120,7 +120,7 @@ def metrics_grid(condition: str, genotype: str, name: str, title_size: float, la
 
 
 def mud_metrics() -> Figure:
-    fig, axes = metrics_grid(MUD, "mudmut", "mud", style.TITLE, style.LABEL, legend_y=1.02)
+    fig, axes = metrics_grid(MUD, "mudmut", "$\\mathit{mud}$", style.TITLE, style.LABEL, legend_y=1.02)
     for ax in axes.values():
         ax.set_yscale("log")
     fig.subplots_adjust(top=0.84, bottom=0.24)

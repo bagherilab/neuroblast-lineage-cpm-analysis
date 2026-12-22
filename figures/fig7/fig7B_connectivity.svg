@@ -367,7 +367,27 @@ L 585.34812 39.296749
     <text style="font-size: 21px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #333333" transform="translate(488.503765 314.924592)">(stronger)</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 17px; font-family: 'Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #c0392b" x="464.706878" y="238.025016" transform="rotate(-0 464.706878 238.025016)">experimental mud</text>
+    <!-- experimental $\mathit{mud}$ -->
+    <g style="fill: #c0392b" transform="translate(464.706878 238.05025)">
+     <text>
+      <tspan x="0" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">e</tspan>
+      <tspan x="9.45459" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">x</tspan>
+      <tspan x="17.95459" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">p</tspan>
+      <tspan x="27.40918" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">e</tspan>
+      <tspan x="36.86377" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">r</tspan>
+      <tspan x="42.524902" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">i</tspan>
+      <tspan x="46.301758" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">m</tspan>
+      <tspan x="60.462891" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">e</tspan>
+      <tspan x="69.91748" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">n</tspan>
+      <tspan x="79.37207" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">t</tspan>
+      <tspan x="84.095215" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">a</tspan>
+      <tspan x="93.549805" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b">l</tspan>
+      <tspan x="97.32666" y="-0.828125" style="font-size: 17px; font-family: 'Arial'; fill: #c0392b"> </tspan>
+      <tspan x="102.049805" y="-0.828125" style="font-style: italic; font-size: 17px; font-family: 'Arial'; fill: #c0392b">m</tspan>
+      <tspan x="116.210938" y="-0.828125" style="font-style: italic; font-size: 17px; font-family: 'Arial'; fill: #c0392b">u</tspan>
+      <tspan x="125.665527" y="-0.828125" style="font-style: italic; font-size: 17px; font-family: 'Arial'; fill: #c0392b">d</tspan>
+     </text>
+    </g>
    </g>
    <g id="line2d_38">
     <defs>

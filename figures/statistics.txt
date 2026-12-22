@@ -14,15 +14,15 @@ WT simulation, NB count (cells): median 1.00, IQR 1.00-1.00, mean 1.00, SD 0.00,
 ## fig4
 
 Experimental WT, exposed fraction of the NB perimeter: median 0.403, IQR 0.236-0.536, n = 60
-Apical axis reorientation, Base: median 0.663, IQR 0.642-0.676, n = 50
+Apical axis reorientation, base: median 0.663, IQR 0.642-0.676, n = 50
 Apical axis reorientation, 15: median 0.566, IQR 0.548-0.608, n = 50
 Apical axis reorientation, 30: median 0.407, IQR 0.234-0.507, n = 50
 Apical axis reorientation, 45: median 0.178, IQR 0.000-0.333, n = 50
-Persistent apical axis rotation, Base: median 0.663, IQR 0.642-0.676, n = 50
+Persistent apical axis rotation, base: median 0.663, IQR 0.642-0.676, n = 50
 Persistent apical axis rotation, 5: median 0.540, IQR 0.513-0.563, n = 50
 Persistent apical axis rotation, 10: median 0.188, IQR 0.092-0.254, n = 50
 Persistent apical axis rotation, 15: median 0.000, IQR 0.000-0.000, n = 50
-Division orientation range, Base: median 0.663, IQR 0.642-0.676, n = 50
+Division orientation range, base: median 0.663, IQR 0.642-0.676, n = 50
 Division orientation range, 24: median 0.602, IQR 0.567-0.625, n = 50
 Division orientation range, 41: median 0.556, IQR 0.517-0.586, n = 50
 Division orientation range, 57: median 0.433, IQR 0.341-0.494, n = 50
@@ -31,12 +31,12 @@ Division orientation range, 90: median 0.085, IQR 0.000-0.205, n = 50
 Differentiation rule (50% offset), apical: median 0.563, IQR 0.535-0.581, n = 50
 Differentiation rule (50% offset), basal: median 0.557, IQR 0.531-0.572, n = 50
 Differentiation rule (50% offset), random: median 0.138, IQR 0.000-0.200, n = 50
-Offset shift, Base: median 0.663, IQR 0.642-0.676, n = 50
+Offset shift, base: median 0.663, IQR 0.642-0.676, n = 50
 Offset shift, 50%: median 0.563, IQR 0.535-0.581, n = 50
 Offset shift, 22%: median 0.604, IQR 0.593-0.621, n = 50
 Offset shift, 7%: median 0.644, IQR 0.631-0.662, n = 50
 NB identity, apical vs basal: Mann-Whitney p = 0.292
-Offset shift, Base: median 48 progeny
+Offset shift, base: median 48 progeny
 Offset shift, 50%: median 29 progeny
 Offset shift, 22%: median 40 progeny
 Offset shift, 7%: median 75 progeny

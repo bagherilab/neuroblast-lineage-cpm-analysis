@@ -29,6 +29,11 @@ def use_style() -> None:
         "legend.fontsize": LABEL,
         "axes.linewidth": 0.8,
         "svg.fonttype": "none",  # keep text editable
+        "mathtext.fontset": "custom",  # italic gene names in the same font as the rest
+        "mathtext.rm": "sans",
+        "mathtext.it": "sans:italic",
+        "mathtext.bf": "sans:bold",
+        "mathtext.bfit": "sans:italic:bold",
         "svg.hashsalt": "neuroblast",  # the same file every time
         "savefig.dpi": 300,
     })

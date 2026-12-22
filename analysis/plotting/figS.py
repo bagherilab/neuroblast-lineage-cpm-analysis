@@ -56,7 +56,7 @@ def experimental_connectivity() -> Figure:
     ax.text(x, mean - 0.02, f"{mean:.1%}", ha="center", va="top", color=style.EXPERIMENT)
     ax.set_xticks(range(len(groups)), groups.index)
     ax.set(xlabel="number of neuroblasts", ylabel="fraction NB-connected", ylim=(0, 1.15))
-    ax.set_title("mudmut experimental NB connectivity", fontweight="bold")
+    ax.set_title("$\\mathbfit{mud}$ mutant experimental NB connectivity", fontweight="bold")
     style.clean_axis(ax)
     fig.tight_layout()
     return fig
